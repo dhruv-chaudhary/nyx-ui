@@ -26,7 +26,7 @@ defineProps(["bot"]);
       </div>
       <div class="runs flex flex-row-reverse justify-start">
         <router-link
-          :to="`/bots/${bot.id}/runs/${run.id}`"
+          :to="`/bots/${bot.id}/runs/${run.runId}`"
           v-for="run in bot.runs"
         >
           <div class="run">
@@ -40,7 +40,7 @@ defineProps(["bot"]);
             <div
               class="rounded-full bg-yellow-500 w-2 ml-1"
               title="running"
-              v-else-if="run.exitCode === null"
+              v-else-if="!run.exitCode"
             >
               &nbsp;
             </div>

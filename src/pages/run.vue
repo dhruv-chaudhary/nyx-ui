@@ -21,7 +21,7 @@ onMounted(async () => {
   >
     <div class="row flex justify-between px-3 py-1">
       <span class="">Start Time</span>
-      <span class="">{{ new Date(runData.start_ts).toLocaleString() }}</span>
+      <span class="">{{ new Date(runData.startTs).toLocaleString() }}</span>
     </div>
     <div class="row flex justify-between px-3 py-1">
       <span class="">Exit Code</span>
@@ -30,7 +30,7 @@ onMounted(async () => {
     <div class="row flex justify-between px-3 py-1">
       <span class="">End Time</span>
       <span class="">{{
-        runData.end_ts ? new Date(runData.end_ts).toLocaleString() : ""
+        runData.endTs ? new Date(runData.endTs).toLocaleString() : ""
       }}</span>
     </div>
   </div>
